@@ -6,8 +6,14 @@ export const portfolio = {
     headline: 'Aspiring Assistant Director | Screenplay Writer | Story Developer',
     intro: 'An aspiring filmmaker combining visual storytelling, screenplay development and modern technology to create meaningful cinematic experiences.',
     location: 'Tamil Nadu, India',
-    email: '', // Add a professional email address here.
-    phone: '', // Add a phone number here if you want it public.
+    address: [
+      '323/18, Saravana Street',
+      'Annaicut Road',
+      'Walaja',
+      'Ranipet District'
+    ],
+    email: 'Kadhaifactory21@gmail.com',
+    phone: '6323579273',
     cv: '', // Add '/rajenderan-cv.pdf' after placing the real CV in public/.
     bio: 'R. Rajenderan is a passionate aspiring Assistant Director pursuing a B.Sc. Data Science degree. His creative practice spans screenplay writing, story development, storyboarding, shot planning and short-film creation, alongside AI-based projects. He is seeking opportunities to contribute to feature-film production and collaborate with experienced filmmaking teams.'
   },
